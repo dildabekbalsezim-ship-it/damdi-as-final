@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дәмді ас — дайындау жолы</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/common.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+    <div class="header-inner">
+        <a class="logo" href="index.html">Дәмді ас</a>
+        <button class="burger" id="burger" aria-label="Мәзірді ашу">
+            <span></span><span></span><span></span>
+        </button>
+        <button class="theme-btn" id="themeBtn" title="Тақырыпты ауыстыру">🌙</button>
+        <nav class="navigation" id="menu">
+            <a href="index.html">Басты бет</a>
+            <a href="recipes.html">Рецепттер</a>
+            <a href="details.html">Дайындау жолы</a>
+            <a href="healthy.html">Пайдалы тағам</a>
+            <a href="share.html">Рецепт ұсыну</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="page-banner">
+        <p class="eyebrow">Асүйге арналған нұсқаулық</p>
+        <h1>Тағамды қалай дайындаймыз?</h1>
+        <p>Қажетті өнімдерді дайындап, қадамдарды ретімен орында.</p>
+    </section>
+
+    <section class="details-section section-wrap">
+        <h2>Рецепттер мен дайындау қадамдары</h2>
+
+        <article class="detail-recipe" id="salad">
+            <div class="detail-number">01</div>
+            <div>
+                <h3>Көкөніс салаты</h3>
+                <img class="detail-photo" src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=85" alt="Жаңа піскен көкөніс салаты">
+                <p><strong>Қажетті өнімдер:</strong></p>
+                <ul class="checklist">
+                    <li><label><input type="checkbox"><span>🍅 қызанақ</span></label></li>
+                    <li><label><input type="checkbox"><span>🥒 қияр</span></label></li>
+                    <li><label><input type="checkbox"><span>🥬 жапырақты көк</span></label></li>
+                    <li><label><input type="checkbox"><span>🌻 өсімдік майы</span></label></li>
+                    <li><label><input type="checkbox"><span>🧂 аздап тұз</span></label></li>
+                </ul>
+                <ol>
+                    <li>Көкөністерді жақсылап жу.</li>
+                    <li>Қызанақ пен қиярды тура.</li>
+                    <li>Көк шөптерді қосып, жеңіл араластыр.</li>
+                    <li>Май мен тұзды қосып, дастарқанға ұсын.</li>
+                </ol>
+                <p class="time">Уақыты: 15 минут</p>
+            </div>
+        </article>
+ 
+        <article class="detail-recipe" id="pasta">
+            <div class="detail-number">02</div>
+            <div>
+                <h3>Көк шөпті паста</h3>
+                <img class="detail-photo" src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=800&q=85" alt="Көк шөп қосылған макарон">
+                <p><strong>Қажетті өнімдер:</strong></p>
+                <ul class="checklist">
+                    <li><label><input type="checkbox"><span>🍝 макарон</span></label></li>
+                    <li><label><input type="checkbox"><span>🫒 зәйтүн майы</span></label></li>
+                    <li><label><input type="checkbox"><span>🧄 сарымсақ</span></label></li>
+                    <li><label><input type="checkbox"><span>🌿 көк шөп</span></label></li>
+                    <li><label><input type="checkbox"><span>🧀 ірімшік</span></label></li>
+                </ul>
+                <ol>
+                    <li>Макаронды қаптамадағы нұсқаулық бойынша қайнат.</li>
+                    <li>Табаға аздап май құйып, туралған сарымсақты қыздыр.</li>
+                    <li>Макарон мен көк шөптерді табаға қосып араластыр.</li>
+                    <li>Қалауыңа қарай ірімшік қосып ұсын.</li>
+                </ol>
+                <p class="time">Уақыты: 25 минут</p>
+            </div>
+        </article>
+ 
+        <article class="detail-recipe" id="pizza">
+            <div class="detail-number">03</div>
+            <div>
+                <h3>Үй пиццасы</h3>
+                <img class="detail-photo" src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=800&q=85" alt="Піскен пицца">
+                <p><strong>Қажетті өнімдер:</strong></p>
+                <ul class="checklist">
+                    <li><label><input type="checkbox"><span>🫓 дайын қамыр</span></label></li>
+                    <li><label><input type="checkbox"><span>🥫 қызанақ тұздығы</span></label></li>
+                    <li><label><input type="checkbox"><span>🧀 ірімшік</span></label></li>
+                    <li><label><input type="checkbox"><span>🫑 тәтті бұрыш</span></label></li>
+                    <li><label><input type="checkbox"><span>🍄 басқа қоспалар</span></label></li>
+                </ul>
+                <ol>
+                    <li>Қамырды жайып, пісіру табасына орналастыр.</li>
+                    <li>Үстіне қызанақ тұздығын жақ.</li>
+                    <li>Ірімшік пен таңдаған қоспаларыңды сал.</li>
+                    <li>Алдын ала қыздырылған пеште қамыр мен қоспалар дайын болғанша пісір.</li>
+                </ol>
+                <p class="time">Уақыты: шамамен 40 минут</p>
+            </div>
+        </article>
+ 
+        <article class="detail-recipe" id="soup">
+            <div class="detail-number">04</div>
+            <div>
+                <h3>Көкөніс сорпасы</h3>
+                <img class="detail-photo" src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=85" alt="Көкөністер қосылған сорпа">
+                <p><strong>Қажетті өнімдер:</strong></p>
+                <ul class="checklist">
+                    <li><label><input type="checkbox"><span>🥔 картоп</span></label></li>
+                    <li><label><input type="checkbox"><span>🥕 сәбіз</span></label></li>
+                    <li><label><input type="checkbox"><span>🧅 пияз</span></label></li>
+                    <li><label><input type="checkbox"><span>💧 су немесе көкөніс сорпасы</span></label></li>
+                    <li><label><input type="checkbox"><span>🧂 тұз</span></label></li>
+                </ul>
+                <ol>
+                    <li>Көкөністерді жуып, ұсақтап тура.</li>
+                    <li>Суды немесе сорпаны қайнат.</li>
+                    <li>Көкөністерді қосып, жұмсарғанша пісір.</li>
+                    <li>Дәмдеуіштерді өз талғамыңа қарай қос.</li>
+                </ol>
+                <p class="time">Уақыты: шамамен 35 минут</p>
+            </div>
+        </article>
+ 
+        <article class="detail-recipe" id="yogurt">
+            <div class="detail-number">05</div>
+            <div>
+                <h3>Жемісті йогурт</h3>
+                <img class="detail-photo" src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=85" alt="Йогурт пен жемістер">
+                <p><strong>Қажетті өнімдер:</strong></p>
+                <ul class="checklist">
+                    <li><label><input type="checkbox"><span>🥛 йогурт</span></label></li>
+                    <li><label><input type="checkbox"><span>🍎 алма немесе жидектер</span></label></li>
+                    <li><label><input type="checkbox"><span>🥣 сұлы үлпектері</span></label></li>
+                </ul>
+                <ol>
+                    <li>Жемістерді жуып, тура.</li>
+                    <li>Йогуртты ыдысқа сал.</li>
+                    <li>Жемістер мен сұлы үлпектерін үстіне қос.</li>
+                    <li>Дайын болған соң бірден ұсын.</li>
+                </ol>
+                <p class="time">Уақыты: 10 минут</p>
+            </div>
+        </article>
+ 
+        <article class="detail-recipe" id="cake">
+            <div class="detail-number">06</div>
+            <div>
+                <h3>Шоколадты торт</h3>
+                <img class="detail-photo" src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=85" alt="Шоколадты торт">
+                <p><strong>Қажетті өнімдер:</strong></p>
+                <ul class="checklist">
+                    <li><label><input type="checkbox"><span>🌾 ұн</span></label></li>
+                    <li><label><input type="checkbox"><span>🥚 жұмыртқа</span></label></li>
+                    <li><label><input type="checkbox"><span>🍫 какао</span></label></li>
+                    <li><label><input type="checkbox"><span>🍬 қант</span></label></li>
+                    <li><label><input type="checkbox"><span>🥛 сүт</span></label></li>
+                    <li><label><input type="checkbox"><span>🥄 рецептке сай қопсытқыш</span></label></li>
+                </ul>
+                <ol>
+                    <li>Құрғақ өнімдерді бір ыдысқа араластыр.</li>
+                    <li>Жұмыртқа мен сүтті қосып, қамыр дайында.</li>
+                    <li>Қамырды қалыпқа құй.</li>
+                    <li>Алдын ала қыздырылған пеште рецепт нұсқаулығына сай пісіріп, суыт.</li>
+                </ol>
+                <p class="time">Уақыты: шамамен 60 минут</p>
+            </div>
+        </article>
+    </section>
+ 
+ 
+    <section class="tip-section">
+        <h2>Асүйдегі шағын кеңес</h2>
+        <p>Дайындауды бастамас бұрын ингредиенттерді түгел дайындап қой. Бұл жұмысты жеңілдетеді.</p>
+        <a class="main-button" href="recipes.html">Басқа рецепттерді қарау</a>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <div>
+            <h3>Дәмді ас</h3>
+            <p>Күн сайын жаңа дәм мен жаңа идея.</p>
+        </div>
+        <div>
+            <h4>Сайт бөлімдері</h4>
+            <a href="index.html">Басты бет</a>
+            <a href="recipes.html">Рецепттер</a>
+            <a href="details.html">Дайындау жолы</a>
+        </div>
+        <div>
+            <h4>Қосымша</h4>
+            <a href="healthy.html">Пайдалы тағам</a>
+            <a href="share.html">Рецепт ұсыну</a>
+            <p>Байланыс: info@damdias.kz</p>
+        </div>
+    </div>
+    <p class="copyright">© 2026 Дәмді ас. Барлық құқық қорғалған.</p>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Жоғары">↑</button>
+
+</body>
+</html>

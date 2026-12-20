@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дәмді ас — рецепт ұсыну</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/common.js" defer></script>
+    <script src="js/share.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+    <div class="header-inner">
+        <a class="logo" href="index.html">Дәмді ас</a>
+        <button class="burger" id="burger" aria-label="Мәзірді ашу">
+            <span></span><span></span><span></span>
+        </button>
+        <button class="theme-btn" id="themeBtn" title="Тақырыпты ауыстыру">🌙</button>
+        <nav class="navigation" id="menu">
+            <a href="index.html">Басты бет</a>
+            <a href="recipes.html">Рецепттер</a>
+            <a href="details.html">Дайындау жолы</a>
+            <a href="healthy.html">Пайдалы тағам</a>
+            <a href="share.html">Рецепт ұсыну</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="page-banner">
+        <p class="eyebrow">Бірге бөлісейік</p>
+        <h1>Өз рецептіңді ұсын</h1>
+        <p>Сүйікті тағамың туралы мәліметтерді төмендегі формаға жаз.</p>
+    </section>
+
+    <section class="share-layout section-wrap">
+        <div class="form-container">
+            <h2>Рецепт туралы мәлімет</h2>
+
+            <form id="recipeForm" novalidate>
+                <div class="form-group">
+                    <label for="recipe-name">Тағамның атауы</label>
+                    <input type="text" id="recipe-name" placeholder="Мысалы, үй палауы">
+                    <small class="error" id="recipe-name-error"></small>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="category">Тағам санаты</label>
+                        <select id="category">
+                            <option value="">Санатты таңда</option>
+                            <option value="breakfast">Таңғы ас</option>
+                            <option value="lunch">Түскі ас</option>
+                            <option value="dinner">Кешкі ас</option>
+                            <option value="dessert">Десерт</option>
+                        </select>
+                        <small class="error" id="category-error"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="time">Дайындау уақыты (минут)</label>
+                        <input type="number" id="time" placeholder="Мысалы, 30">
+                        <small class="error" id="time-error"></small>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="ingredients">Қажетті өнімдер</label>
+                    <textarea id="ingredients" rows="5" placeholder="Өнімдер мен олардың мөлшерін жаз..."></textarea>
+                    <small class="error" id="ingredients-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="instructions">Дайындау жолы</label>
+                    <textarea id="instructions" rows="6" maxlength="500" placeholder="Қадамдарды ретімен жаз..."></textarea>
+                    <small class="counter" id="counter">0 / 500</small>
+                    <small class="error" id="instructions-error"></small>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="author">Автордың аты</label>
+                        <input type="text" id="author" placeholder="Атыңды жаз">
+                        <small class="error" id="author-error"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Электрондық пошта</label>
+                        <input type="email" id="email" placeholder="name@mail.kz">
+                        <small class="error" id="email-error"></small>
+                    </div>
+                </div>
+
+                <p class="success" id="success" role="status" 
+                   style="display: none;"> 
+                     ✅ Рахмет! Рецептің қабылданды! </p>
+                <p class="error" id="server-error" role="alert" 
+                   style="display: none;"></p>
+                <button type="submit">Рецептті ұсыну</button>
+            </form>
+        </div>
+
+        <aside class="share-aside">
+            <div class="aside-icon">🥣</div>
+            <h2>Жақсы рецепт қалай жазылады?</h2>
+            <p>Рецептті басқа адам да түсініп, дайындай алатындай етіп жаз.</p>
+            <ul>
+                <li>Өнімдердің атауын көрсет.</li>
+                <li>Мөлшерін мүмкіндігінше нақты жаз.</li>
+                <li>Дайындау қадамдарын ретімен бер.</li>
+                <li>Дайындау уақытын көрсет.</li>
+            </ul>
+            <a href="details.html">Рецепт мысалдарын қарау →</a>
+        </aside>
+    </section>
+
+    <section class="tip-section">
+        <h2>Өзгеріс енгізуден қорықпа!</h2>
+        <p>Өзіңе ұнайтын дәмдерді біріктіріп, жаңа тағам ойлап табуға болады.</p>
+    </section>
+
+    <section class="challenge-section">
+    <div class="challenge-inner">
+        <p class="eyebrow">Аптаның челленджі</p>
+        <h2>Аспаздық челлендж: өз рецептіңмен қатыс!</h2>
+        <p class="challenge-intro">
+            Әр аптада жаңа тақырып беріледі. Бір тақырыпты таңда да, рецептіңді жібер.
+        </p>
+    
+ 
+        <div class="challenge-list">
+            <article class="challenge-card">
+                <div class="challenge-icon">⏱️</div>
+                <span class="challenge-tag">15 минут</span>
+                <h3>Жылдам ас</h3>
+                <p>Он бес минутта әзір болатын тағам ойлап тап.</p>
+            </article>
+ 
+            <article class="challenge-card">
+                <div class="challenge-icon">🥕</div>
+                <span class="challenge-tag">5 өнім</span>
+                <h3>Бес өнімнен ғана</h3>
+                <p>Тек бес ингредиент қолданып, дәмді тағам дайында.</p>
+            </article>
+ 
+            <article class="challenge-card">
+                <div class="challenge-icon">🫖</div>
+                <span class="challenge-tag">Ұлттық дәм</span>
+                <h3>Қазақ асханасы</h3>
+                <p>Әжең пісіретін тағамды өз үлгіңмен қайта ұсын.</p>
+            </article>
+        </div>
+ 
+        <a class="main-button" href="#recipe-name">Қатысу</a>
+        
+    </div>
+</section>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <div>
+            <h3>Дәмді ас</h3>
+            <p>Күн сайын жаңа дәм мен жаңа идея.</p>
+        </div>
+        <div>
+            <h4>Сайт бөлімдері</h4>
+            <a href="index.html">Басты бет</a>
+            <a href="recipes.html">Рецепттер</a>
+            <a href="details.html">Дайындау жолы</a>
+        </div>
+        <div>
+            <h4>Қосымша</h4>
+            <a href="healthy.html">Пайдалы тағам</a>
+            <a href="share.html">Рецепт ұсыну</a>
+            <p>Байланыс: info@damdias.kz</p>
+        </div>
+    </div>
+    <p class="copyright">© 2026 Дәмді ас. Барлық құқық қорғалған.</p>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Жоғары">↑</button>
+
+</body>
+</html>

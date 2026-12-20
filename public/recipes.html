@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дәмді ас — рецепттер</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/common.js" defer></script>
+    <script src="js/favourites.js" defer></script>
+    <script src="js/recipes.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+    <div class="header-inner">
+        <a class="logo" href="index.html">Дәмді ас</a>
+        <button class="burger" id="burger" aria-label="Мәзірді ашу">
+            <span></span><span></span><span></span>
+        </button>
+        <button class="theme-btn" id="themeBtn" title="Тақырыпты ауыстыру">🌙</button>
+        <nav class="navigation" id="menu">
+            <a href="index.html">Басты бет</a>
+            <a href="recipes.html">Рецепттер</a>
+            <a href="details.html">Дайындау жолы</a>
+            <a href="healthy.html">Пайдалы тағам</a>
+            <a href="share.html">Рецепт ұсыну</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="page-banner">
+        <p class="eyebrow">Өзіңе ұнағанын таңда</p>
+        <h1>Біздің рецепттер</h1>
+        <p>Таңғы ас, түскі ас, кешкі ас және тәтті тағамдар.</p>
+    </section>
+
+    <section class="recipe-section section-wrap">
+        <h2>Танымал тағамдар</h2>
+
+        <!-- Карточкалар JavaScript арқылы data.js-тен жасалады -->
+        <div class="search-box">
+            <input type="text" id="search" placeholder="🔍 Тағамды іздеу...">
+            <div class="filter-buttons" id="filters">
+                <button class="filter-btn active" data-cat="all">Барлығы</button>
+                <button class="filter-btn" data-cat="Таңғы ас">Таңғы ас</button>
+                <button class="filter-btn" data-cat="Түскі ас">Түскі ас</button>
+                <button class="filter-btn" data-cat="Кешкі ас">Кешкі ас</button>
+                <button class="filter-btn" data-cat="Десерт">Десерт</button>
+            </div>
+            <div class="sort-row">
+                <label for="sort">Сұрыптау:</label>
+                <select id="sort">
+                    <option value="none">Әдепкі</option>
+                    <option value="name">Атауы бойынша (А-Я)</option>
+                    <option value="time">Уақыты бойынша (аз → көп)</option>
+                </select>
+                <button class="filter-btn" id="favOnly">❤️ Таңдаулылар (<span id="favCount">0</span>)</button>
+            </div>
+        </div>
+
+        <p class="no-result" id="noResult">Өкінішке қарай, ештеңе табылмады 😢</p>
+        <div class="recipe-list" id="recipeList"></div>
+    </section>
+
+    <!-- Модальды терезе -->
+    <div class="modal" id="modal">
+        <div class="modal-box">
+            <button class="modal-close" id="modalClose">×</button>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <section class="table-section">
+        <div class="section-wrap">
+            <h2>Тағамдарды салыстыру</h2>
+            <p>Бұл кесте өзіңе ыңғайлы рецепт таңдауға көмектеседі.</p>
+
+            <div class="table-scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Тағам</th>
+                            <th>Уақыты</th>
+                            <th>Күрделілігі</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Көкөніс салаты</td>
+                            <td>15 минут</td>
+                            <td>Оңай</td>
+                        </tr>
+                        <tr>
+                            <td>Көк шөпті паста</td>
+                            <td>25 минут</td>
+                            <td>Оңай</td>
+                        </tr>
+                        <tr>
+                            <td>Үй пиццасы</td>
+                            <td>40 минут</td>
+                            <td>Орташа</td>
+                        </tr>
+                        <tr>
+                            <td>Көкөніс сорпасы</td>
+                            <td>35 минут</td>
+                            <td>Оңай</td>
+                        </tr>
+                        <tr>
+                            <td>Жемісті йогурт</td>
+                            <td>10 минут</td>
+                            <td>Оңай</td>
+                        </tr>
+                        <tr>
+                            <td>Шоколадты торт</td>
+                            <td>60 минут</td>
+                            <td>Орташа</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <div>
+            <h3>Дәмді ас</h3>
+            <p>Күн сайын жаңа дәм мен жаңа идея.</p>
+        </div>
+        <div>
+            <h4>Сайт бөлімдері</h4>
+            <a href="index.html">Басты бет</a>
+            <a href="recipes.html">Рецепттер</a>
+            <a href="details.html">Дайындау жолы</a>
+        </div>
+        <div>
+            <h4>Қосымша</h4>
+            <a href="healthy.html">Пайдалы тағам</a>
+            <a href="share.html">Рецепт ұсыну</a>
+            <p>Байланыс: info@damdias.kz</p>
+        </div>
+    </div>
+    <p class="copyright">© 2026 Дәмді ас. Барлық құқық қорғалған.</p>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Жоғары">↑</button>
+
+</body>
+</html>

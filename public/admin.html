@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дәмді ас — Admin Panel</title>
+    <link rel="stylesheet" href="css/admin.css">
+    <script src="js/admin.js" defer></script>
+</head>
+<body>
+
+<header class="admin-header">
+    <a href="index.html">Дәмді ас</a>
+    <span>Admin Panel</span>
+</header>
+
+<main class="admin-container">
+
+    <h1>Басқару панелі</h1>
+    <p>Рецепттер мен қолданушылардың ұсыныстарын басқару.</p>
+
+    <div class="stats">
+        <div class="stat-card">
+            <p>Барлық рецепттер</p>
+            <h2 id="recipeCount">—</h2>
+        </div>
+
+        <div class="stat-card">
+            <p>Қолданушылардың ұсыныстары</p>
+            <h2 id="submissionCount">—</h2>
+        </div>
+    </div>
+
+    <p id="message" role="status"></p>
+
+    <section class="admin-section">
+        <h2>Жаңа рецепт қосу</h2>
+
+        <form id="addRecipeForm">
+
+            <label for="name">Тағамның атауы</label>
+            <input id="name" maxlength="100" required>
+
+            <label for="category">Санаты</label>
+            <select id="category" required>
+                <option value="">Санатты таңда</option>
+                <option>Таңғы ас</option>
+                <option>Түскі ас</option>
+                <option>Кешкі ас</option>
+                <option>Десерт</option>
+            </select>
+
+            <label for="time">Дайындау уақыты (минут)</label>
+            <input id="time" type="number"
+                   min="1" max="300" required>
+
+            <label for="level">Күрделілігі</label>
+            <select id="level" required>
+                <option>Оңай</option>
+                <option>Орташа</option>
+                <option>Қиын</option>
+            </select>
+
+            <label for="image">Сурет сілтемесі</label>
+            <input id="image" type="url" required>
+
+            <label for="text">Сипаттамасы</label>
+            <textarea id="text" rows="4" required></textarea>
+
+            <button type="submit">+ Рецепт қосу</button>
+
+        </form>
+    </section>
+
+    <section class="admin-section">
+        <h2>Барлық рецепттер</h2>
+        <div id="adminRecipes">Жүктелуде...</div>
+    </section>
+
+    <section class="admin-section">
+        <h2>Қолданушылардың ұсыныстары</h2>
+        <div id="adminSubmissions">Жүктелуде...</div>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Дәмді ас — Admin Panel</p>
+</footer>
+
+</body>
+</html>
