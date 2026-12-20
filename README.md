@@ -195,11 +195,11 @@ The administrator can:
 
 ## Team Members
 
-1. Балсезім
-2. Қарақат
-3. Аңсаған
-4. Алина
-5. Жанару
+1.Ansagan Amangeldiyeva
+2.Karakat Almasova
+3.Oralbek Zhanaru
+4.Bekmambetova Alina
+5.Dildabek Balsezim
 
 ## Midterm Feedback and Improvements
 
