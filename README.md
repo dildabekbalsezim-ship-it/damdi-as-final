@@ -201,6 +201,13 @@ The administrator can:
 4.Bekmambetova Alina
 5.Dildabek Balsezim
 
+Person	Files
+Balsezim -	server.js, db.js, .env.example, .gitignore, package.json
+Karakat -	schema.sql, seed.sql, pgAdmin
+Ansağan	- recipes.js — part involving the new Fetch API
+Alina - share.html, share.js — part involving backend integration
+Janaru - admin.html, admin.js, admin.css, README.md
+
 ## Midterm Feedback and Improvements
 
 No specific corrective feedback was provided by
